@@ -1,1 +1,1 @@
-This repo and wiki should contain all the necessary info to run python scripts using Dan Foreman-Mackey's emcee package on Calcul Quebec's resources.
+This repo and wiki should contain all the necessary info to run python scripts using Dan Foreman-Mackey's emcee package on several of Calcul Quebec's clusters.
