@@ -1,1 +1,1 @@
-This is a guide to running python scripts with Dan Foreman-Mackey's emcee package on Calcul Quebec's super computers
+This repo and wiki should contain all the necessary info to run python scripts using Dan Foreman-Mackey's emcee package on Calcul Quebec's resources.
