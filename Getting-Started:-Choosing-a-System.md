@@ -39,3 +39,6 @@ _These should suffice, since emcee with MPI runs the jobs in paralell and then c
 *Cottos
 *Guillimin (hb and lm queues)
 *Mp2 (qfbb queue) 
+
+
+More information about the specs of each server can be found [here](https://wiki.calculquebec.ca/w/Table_summarizing_properties_of_Calcul_Qu%C3%A9bec_servers)
