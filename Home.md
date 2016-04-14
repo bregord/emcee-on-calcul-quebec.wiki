@@ -1,0 +1,1 @@
+This is a guide to running python scripts with Dan Foreman-Mackey's emcee package on Calcul Quebec's super computers
