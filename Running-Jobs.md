@@ -10,23 +10,36 @@ Jobs, in the form of submission files, will be submitted to Moab or Maui via the
 
 Other commands for interacting with Torque, Maui and Moab can be found below.
 
-[Torque commands](https://wiki.calculquebec.ca/w/Torque/en)
+[Torque commands](https://wiki.calculquebec.ca/w/Torque/en)  
 
-[Maui commands](https://wiki.calculquebec.ca/w/Maui/en) (For Guillimin and Colosse only)
 
-[Moab commands](https://wiki.calculquebec.ca/w/Moab/en#tab=tab1)
+[Maui commands](https://wiki.calculquebec.ca/w/Maui/en) (For Guillimin and Colosse only)  
+
+
+[Moab commands](https://wiki.calculquebec.ca/w/Moab/en#tab=tab1)  
+
 
 ##Modules
 
 
-[List of modules available on Colosse](https://wiki.calculquebec.ca/w/Modules_available_on_Colosse)
-[List of modules available on Guillimin](https://wiki.calculquebec.ca/w/Modules_available_on_Guillimin)
-[List of modules available on Hades and Briaree](https://wiki.calculquebec.ca/w/Modules_available_on_Briar%C3%A9e)
-[List of modules available on MP2](https://wiki.calculquebec.ca/w/Modules_available_on_MP2)
-[List of modules available on MS2](https://wiki.calculquebec.ca/w/Modules_disponibles_sur_MS2)
+
+More information regarding installing software not found in the modules, or making your own can be found [here](https://wiki.calculquebec.ca/w/Your_code_on_the_compute_servers#tab=tab2)
+
+[List of modules available on Colosse](https://wiki.calculquebec.ca/w/Modules_available_on_Colosse)  
+
+[List of modules available on Guillimin](https://wiki.calculquebec.ca/w/Modules_available_on_Guillimin)  
+
+[List of modules available on Hades and Briaree](https://wiki.calculquebec.ca/w/Modules_available_on_Briar  
+%C3%A9e)  
+
+[List of modules available on MP2](https://wiki.calculquebec.ca/w/Modules_available_on_MP2)  
+
+[List of modules available on MS2](https://wiki.calculquebec.ca/w/Modules_disponibles_sur_MS2)  
+
 Note: Psi doesn't use a module system
 
 ##Submission Files
+
 
 
 ##Actual submission
