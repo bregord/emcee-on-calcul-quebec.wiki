@@ -65,17 +65,27 @@ Lastly, I added all the module commands to my .bash_profile to ensure a consiste
 
 ##3 Create a submission file
 The submission file I used is outlined below:
+
     #!/bin/bash
+
     #PBS -l nodes=4:ppn=4
+
     #PBS -l walltime=00:30:00
+
     #PBS -A your-compute-canada-project-id 
+
     #Your id should be of the form abc-123-aa
+
     #PBS -V
+
     #PBS -N JobName
+
     #PBS -l pmem=4000m
+
     #PBS -m bae
  
     # Defining an email address. If you want to send emails to a specific
+
     # email address, specify it with the following option
 
     #PBS -M your.email@mail.mcgill.ca
