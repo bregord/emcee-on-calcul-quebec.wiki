@@ -67,21 +67,13 @@ Lastly, I added all the module commands to my .bash_profile to ensure a consiste
 The submission file I used is outlined below:
 
     #!/bin/bash
-
     #PBS -l nodes=4:ppn=4
-
     #PBS -l walltime=00:30:00
-
     #PBS -A your-compute-canada-project-id 
-
     #Your id should be of the form abc-123-aa
-
     #PBS -V
-
     #PBS -N JobName
-
     #PBS -l pmem=4000m
-
     #PBS -m bae
  
     # Defining an email address. If you want to send emails to a specific
@@ -100,6 +92,7 @@ The submission file I used is outlined below:
 
     source env/bin/activate
      
+    #this specifies the program's output
     program.py > output.txt
 
 Lines prefixed by #PBS are options given Torque to specify how to run your job.
