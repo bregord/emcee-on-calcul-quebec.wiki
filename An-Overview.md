@@ -8,5 +8,4 @@
 
 4. [Run a test job]()
 
-5. [Run or generate your job]()
-
+5. [Run your job]()
