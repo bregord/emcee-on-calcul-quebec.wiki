@@ -2,13 +2,13 @@
 ###Transferring to the server
 The following script can be used, assuming ssh authentication has been setup:
 
-    $ python donut.py [CLUSTER NAME] --transfer-to build-script: SCRIPT_NAME.sh programs: PROGRAM1.PY ... data: data1 data2...
+    $ python donut.py [CLUSTER NAME] --transfer-to directory: file1 file2 file3
 
 The default behaviour of the donut script is to initialize a workspace directory, which will contain all the programs and the program output, a data directory for all data, and a jobs directory for the build script and  job output.
 
 ###Transferring files from the server
 
-    $ python donut.py [CLUSTER NAME] --transfer-from folder/filename
+    $ python donut.py [CLUSTER NAME] --transfer-from directory: folder/filename
 
 This script transfers files, with all paths relative to the workspace directory. By default, all folders are named "data", "programs", or "jobs" 
 
