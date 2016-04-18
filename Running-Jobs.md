@@ -45,5 +45,6 @@ Note: Psi doesn't use a module system
 ##Actual submission
 All of Calcul Quebec's systems vary slighly in their particular configurations. More information about specific queues that can be used, how memory allocation is handled, and other information can be found[here](https://wiki.calculquebec.ca/w/Running_jobs#Additional_server-specific_documentation)
 
-##Example of a working submission file on Colosse:
+##Example of a working submission file on Guillimin:
 
+##Example of a working submission file on Briaree:
