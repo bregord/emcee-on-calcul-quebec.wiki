@@ -59,9 +59,7 @@ And install all the required python packages. It should be noted that a few may 
     
     $ pip install scipy, mpi4py, emcee
 
-
 Lastly, I added all the module commands to my .bash_profile to ensure a consistent environment every time I logged on. Other servers than the guillimin have a .modules file where this can be done.
-
 
 ##3 Create a submission file
 The submission file I used is outlined below:
@@ -77,9 +75,7 @@ The submission file I used is outlined below:
     #PBS -m bae
  
     # Defining an email address. If you want to send emails to a specific
-
     # email address, specify it with the following option
-
     #PBS -M your.email@mail.mcgill.ca
  
     cd ~/workspace/program
