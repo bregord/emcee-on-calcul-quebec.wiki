@@ -6,6 +6,6 @@
 
 3. [Write or generate a submission script]()
 
-4. [Run a test job]()
+4. [Run a test job](https://github.com/bregord/emcee-on-calcul-quebec/wiki/Running-Jobs)
 
-5. [Run your job]()
+5. [Run your job](https://github.com/bregord/emcee-on-calcul-quebec/wiki/Running-Jobs)
