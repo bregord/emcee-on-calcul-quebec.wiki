@@ -3,7 +3,7 @@ Below is an outline of the process I used to get Joel's code working on Guillimi
 ## 1. Ensure that the program to be run is able to be run with emcee
 Full documentation by Dan Foreman-Mackey found [here](http://dan.iel.fm/emcee/current/user/advanced/#using-mpi-to-distribute-the-computations)
 
-1 Ensure the file is [pickleable]() i.e.
+1 Ensure the file is [pickleable](https://docs.python.org/2/library/pickle.html#what-can-be-pickled-and-unpickled)
 
 2 import the emcee utils module, specifically the MPIPool object "from emcee.utils import MPIPool" 
 
