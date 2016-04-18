@@ -1,6 +1,6 @@
 ## The Basic Process
 
-1. [Choose a cluster]()
+1. [Choose a cluster](https://github.com/bregord/emcee-on-calcul-quebec/wiki/Getting-Started:-Choosing-a-System)
 
 2. [Transfer files]()
 
