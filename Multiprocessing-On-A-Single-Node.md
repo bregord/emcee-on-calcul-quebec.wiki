@@ -15,6 +15,6 @@ In addition, lnpostfn and args need to be pickleable. Information as to what is 
 The only changes to the submission script inovles restricting it to a single node, and choosing a number of processes that is the same as the number of threads you specified in your python file.
 
 Specifically, just thange the -l argument in the submission script.
-    #PBS -l nodes=1:ppn=4
+     #PBS -l nodes=1:ppn=4
 
 More information on multiprocessing without MPI can be found on the emcee site [here](http://dan.iel.fm/emcee/current/user/advanced/#multiprocessing)   
