@@ -25,3 +25,6 @@ Then, use the mpiexec command with the -npernode flag to specify the number of p
 
 ###More Information
 More information about Colosse, its specs, and usage policies can be found on the Calcul Quebec wiki [here](https://wiki.calculquebec.ca/w/Colosse/en)
+
+###Brendan's Note:
+It is important to note that I couldn't actually get emcee to run on Colosse due to problems with trying to install mpi4py with the the python2.7 modules colosse has made availabe. 
