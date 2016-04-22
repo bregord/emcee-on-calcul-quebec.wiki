@@ -8,7 +8,7 @@ The basic workflow is as follows:
 
 Jobs, in the form of submission files, will be submitted to Moab or Maui via the "msub" or "qsub" commands. Those schedulers will then place the job in a queue of other jobs, according to an allocation algorithm that priortizes users who have used less of their allocated time than others first. When a user's submission reaches the top of the queue, and resources are available, the submission file will be given to torque which will then allocate resources for it and run it.
 
-Other commands for interacting with Torque, Maui and Moab can be found below.
+Other commands for interacting with Torque, Maui and Moab (to see available resources, or your job's status in the queue) can be found below.
 
 [Torque commands](https://wiki.calculquebec.ca/w/Torque/en)  
 
@@ -20,7 +20,6 @@ Other commands for interacting with Torque, Maui and Moab can be found below.
 
 
 ##Modules
-
 
 
 More information regarding installing software not found in the modules, or making your own can be found [here](https://wiki.calculquebec.ca/w/Your_code_on_the_compute_servers#tab=tab2)
