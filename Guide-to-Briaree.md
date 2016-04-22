@@ -17,7 +17,7 @@ The following Queues are available:
 
 * hp    
 
-Information about teh restrictions on these queues can be found on the Calcul Quebec wiki [here](https://wiki.calculquebec.ca/w/Ex%C3%A9cuter_une_t%C3%A2che/en#Additional_server-specific_documentation)
+Information about the restrictions on these queues can be found on the Calcul Quebec wiki [here](https://wiki.calculquebec.ca/w/Ex%C3%A9cuter_une_t%C3%A2che/en#Additional_server-specific_documentation)
 
 ###Requesting Nodes with 48GB or 92GB worth of Memory
 Briaree has 314 nodes with 48 GB and 42 nodes with 92GB. Requesting access to these is slightly different than normal.
