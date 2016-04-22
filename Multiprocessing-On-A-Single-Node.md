@@ -18,4 +18,5 @@ Specifically, just thange the -l argument in the submission script.
 
      #PBS -l nodes=1:ppn=4
 
+###Further reading
 More information on multiprocessing without MPI can be found on the emcee site [here](http://dan.iel.fm/emcee/current/user/advanced/#multiprocessing)   
