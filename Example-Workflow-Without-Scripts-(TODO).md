@@ -3,21 +3,20 @@ Below is an outline of the process I used to get Joel's code working on Guillimi
 ## 1. Ensure that the program to be run is able to be run with emcee
 Full documentation by Dan Foreman-Mackey found [here](http://dan.iel.fm/emcee/current/user/advanced/#using-mpi-to-distribute-the-computations)
 
-1 Ensure the file is [pickleable](https://docs.python.org/2/library/pickle.html#what-can-be-pickled-and-unpickled)
+1 import the emcee utils module, specifically the MPIPool object "from emcee.utils import MPIPool" 
 
-2 import the emcee utils module, specifically the MPIPool object "from emcee.utils import MPIPool" 
-
-3 Initialize the pool object, with loadbalancing 
+2 Initialize the pool object, with loadbalancing 
 
     pool = MPIPool(loadbalance=True)
     if not pool.is_master():
         pool.wait()
         sys.exit(0)
 
-4 Initialize the sampler, with the pool passed in as an argument
-    sampler = emcee.EnsembleSampler(nwalkers, ndim, lnprob, pool=pool)
+3 Initialize the sampler, with the pool passed in as an argument. Ensure the lnpostfn and args parameters in your sampler are [pickleable](https://docs.python.org/2/library/pickle.html#what-can-be-pickled-and-unpickled)       
 
-5 Close the pool
+    sampler = emcee.EnsembleSampler(nwalkers, ndim, lnpostfn, args=[], pool=pool)
+
+4 Close the pool
     pool.close()
 
 ##2 SSH onto the server, and initialize the environment
