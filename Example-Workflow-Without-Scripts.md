@@ -1,4 +1,4 @@
-Below is an outline of the process I used to get code working without the use of the filetransfer and initialization scripts. The following assumes that the script using emcee was written using the python2.7 interpreter. 
+Below is an outline of the process I used to get code working without the use of the filetransfer and initialization scripts. The following assumes that the script using emcee was written using the python2.7
 
 ## 1. Ensure that the program to be run is able to be run with emcee
 Full documentation by Dan Foreman-Mackey found [here](http://dan.iel.fm/emcee/current/user/advanced/#using-mpi-to-distribute-the-computations)
