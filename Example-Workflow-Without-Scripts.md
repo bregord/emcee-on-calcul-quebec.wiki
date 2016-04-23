@@ -1,4 +1,4 @@
-Below is an outline of the process I used to get code working without the use of the filetransfer and initialization scripts.
+Below is an outline of the process I used to get code working without the use of the filetransfer and initialization scripts. The following assumes that the script using emcee was written using the python2.7 interpreter. 
 
 ## 1. Ensure that the program to be run is able to be run with emcee
 Full documentation by Dan Foreman-Mackey found [here](http://dan.iel.fm/emcee/current/user/advanced/#using-mpi-to-distribute-the-computations)
@@ -97,13 +97,16 @@ An example of a submission file with all possible options can be found [here](ht
 
 ##4 Transfer files
 
-Transferring data:
+Transferring data:  
+
     $ scp data.dat username@guillimin.hpc.mcgill.ca:~/workspace/data/
 
-Transfering programs:
+Transfering programs: 
+
     $ scp program.py username@guillimin.hpc.mcgill.ca:~/workspace/program/
 
-Transferring build script:
+Transferring build script:  
+
     $ scp build.sh username@guillimin.hpc.mcgill.ca:~/workspace/jobs/
 
 ##5 Submit Job
