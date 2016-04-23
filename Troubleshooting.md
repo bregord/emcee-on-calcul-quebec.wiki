@@ -1,5 +1,3 @@
-
-
 Below are some general problems one may run into, and ways that one might find a solution. These errors can be found by inspecting the JOBNAME.eNNNNN file output by Torque after your job has finished executing.  
 
 
