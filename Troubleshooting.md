@@ -5,7 +5,7 @@ Below are some general problems one may run into, and ways that one might find a
 Often, the first indication that something will be wrong will be the automatically generated email (assuming you used the -M flag in your submission script) you will have received regarding the completion of your job. Often, your job will use all of its allocated time, regardless of whether or not it actually completed successfully or not. This is part of why tests are so highly recommended.
 
 ###Out of memory error
-Each node has a certain memory allocation, and each process on that node will take a fraction of that memory. For example, 24 GB amongst 8 processes results in 3GB per process.   
+Assuming everything went correctly in your setup and testing, this will likely be your most common issue. Essentially, running your script on a cluster means that you will be handing off your script to a bunch of different nodes. Each node will run multiples instances of your script, with each running on a different process. Once each process terminates, the results will be collected and your final result will be calculated. Each node has a certain memory allocation, and each process on that node will take a fraction of that memory. For example, 24 GB amongst 8 processes results in 3GB per process. For scripts involving a large number of parameters, or a large number of walkers and dimensions, this memory will be eaten up rather fast, leading to the Out of Memor Error.   
 
 There are several ways to solve this problem:
 * Reduce the number of processes per node.  
